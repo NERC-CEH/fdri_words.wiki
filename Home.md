@@ -1,1 +1,1 @@
-Welcome to the fdri_weeknotes wiki!
+Welcome to the fdri_words wiki!
